@@ -1,29 +1,29 @@
 {
-  "updated": "2026-11-27 16:27 UTC",
-  "total": 127338,
-  "added_since_last_run": 65,
-  "removed_since_last_run": 288,
-  "added_recently": 65,
-  "removed_recently": 288,
-  "net_drift": -223,
-  "downgraded_recently": 0,
+  "updated": "2026-11-30 18:52 UTC",
+  "total": 127283,
+  "added_since_last_run": 96,
+  "removed_since_last_run": 151,
+  "added_recently": 96,
+  "removed_recently": 151,
+  "net_drift": -55,
+  "downgraded_recently": 2,
   "total_flagged": 9490,
-  "total_serious": 2316,
-  "total_notable": 1719,
+  "total_serious": 2305,
+  "total_notable": 1715,
   "total_nmw": 389,
-  "risk_pct": 7.45,
+  "risk_pct": 7.46,
   "top_flagged_locations": [
     [
       "London",
-      2738
+      2732
     ],
     [
       "Manchester",
-      256
+      255
     ],
     [
       "Birmingham",
-      225
+      224
     ],
     [
       "Leicester",
@@ -31,29 +31,29 @@
     ],
     [
       "Glasgow",
-      110
+      109
     ]
   ],
   "top_revoked_sectors": [
     [
       "Finance & Professional",
-      24
-    ],
-    [
-      "Hospitality & Food",
-      22
-    ],
-    [
-      "Tech & Software",
-      20
+      13
     ],
     [
       "Healthcare & Care",
-      20
+      12
     ],
     [
-      "Education & Research",
-      12
+      "Hospitality & Food",
+      10
+    ],
+    [
+      "Tech & Software",
+      9
+    ],
+    [
+      "Media & Creative",
+      7
     ]
   ],
   "top_towns": [
