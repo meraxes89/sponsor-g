@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-02 01:52 UTC",
-  "total": 127288,
-  "added_since_last_run": 68,
-  "removed_since_last_run": 63,
-  "added_recently": 68,
-  "removed_recently": 63,
-  "net_drift": 5,
-  "downgraded_recently": 0,
+  "updated": "2026-12-03 06:48 UTC",
+  "total": 127299,
+  "added_since_last_run": 76,
+  "removed_since_last_run": 65,
+  "added_recently": 76,
+  "removed_recently": 65,
+  "net_drift": 11,
+  "downgraded_recently": 3,
   "total_flagged": 9490,
-  "total_serious": 2302,
+  "total_serious": 2299,
   "total_notable": 1716,
   "total_nmw": 389,
-  "risk_pct": 7.46,
+  "risk_pct": 7.45,
   "top_flagged_locations": [
     [
       "London",
-      2732
+      2730
     ],
     [
       "Manchester",
@@ -23,7 +23,7 @@
     ],
     [
       "Birmingham",
-      224
+      223
     ],
     [
       "Leicester",
@@ -37,22 +37,22 @@
   "top_revoked_sectors": [
     [
       "Healthcare & Care",
-      11
+      10
     ],
     [
       "Hospitality & Food",
-      6
-    ],
-    [
-      "Tech & Software",
-      5
+      3
     ],
     [
       "Finance & Professional",
-      2
+      3
     ],
     [
-      "Construction & Engineering",
+      "Retail & Commerce",
+      3
+    ],
+    [
+      "Motor & Automotive",
       2
     ]
   ],
