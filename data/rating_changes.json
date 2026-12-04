@@ -1,20 +1,35 @@
 {
-  "updated": "2026-12-03 06:48 UTC",
+  "updated": "2026-12-04 14:36 UTC",
   "changes": [
     [
-      "SEAVIEW HOUSE PRIVATE NURSING HOME",
-      "Bangor",
+      "Pramukh Trading Limited",
+      "St. Georges",
       "A -> B"
     ],
     [
-      "Ur Hands Care Ltd",
-      "Luton",
-      "A -> B"
-    ],
-    [
-      "MBANDS LIMITED",
+      "RA Care Services Limited",
       "London",
       "A -> B"
+    ],
+    [
+      "The charity of the congregation of the Ursulines of Jesus",
+      "Swansea",
+      "A -> B"
+    ],
+    [
+      "Foxglove Supported Living Limited",
+      "Hull",
+      "A -> B"
+    ],
+    [
+      "DIGITAL SERVICES HUB LIMITED",
+      "London",
+      "A -> B"
+    ],
+    [
+      "Woodway House Residential Care Home",
+      "Leicester",
+      "B -> A"
     ]
   ]
 }
