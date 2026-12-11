@@ -1,14 +1,24 @@
 {
-  "updated": "2026-12-10 22:16 UTC",
+  "updated": "2026-12-11 23:09 UTC",
   "changes": [
     [
-      "Little Acre Care Home",
-      "Wigton",
+      "The Crown Hotel (Wetheral) Limited",
+      "Carlisle",
       "A -> B"
     ],
     [
-      "Akaal Transport Ltd",
-      "Leicester, Leicestershire",
+      "Homeleigh Residential Care Home",
+      "London",
+      "A -> B"
+    ],
+    [
+      "H E DIRECT LTD",
+      "London, England,",
+      "B -> A"
+    ],
+    [
+      "Vishomil Limited",
+      "Oldham",
       "B -> A"
     ]
   ]
