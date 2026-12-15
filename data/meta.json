@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-11 23:09 UTC",
-  "total": 127362,
-  "added_since_last_run": 72,
-  "removed_since_last_run": 85,
-  "added_recently": 72,
-  "removed_recently": 85,
-  "net_drift": -13,
+  "updated": "2026-12-15 01:13 UTC",
+  "total": 127291,
+  "added_since_last_run": 128,
+  "removed_since_last_run": 199,
+  "added_recently": 128,
+  "removed_recently": 199,
+  "net_drift": -71,
   "downgraded_recently": 2,
   "total_flagged": 9490,
-  "total_serious": 2271,
-  "total_notable": 1708,
+  "total_serious": 2263,
+  "total_notable": 1701,
   "total_nmw": 389,
-  "risk_pct": 7.45,
+  "risk_pct": 7.46,
   "top_flagged_locations": [
     [
       "London",
-      2718
+      2712
     ],
     [
       "Manchester",
-      253
+      252
     ],
     [
       "Birmingham",
@@ -27,7 +27,7 @@
     ],
     [
       "Leicester",
-      116
+      115
     ],
     [
       "Glasgow",
@@ -36,24 +36,24 @@
   ],
   "top_revoked_sectors": [
     [
-      "Hospitality & Food",
-      16
-    ],
-    [
       "Healthcare & Care",
-      7
+      22
     ],
     [
-      "Construction & Engineering",
-      6
+      "Hospitality & Food",
+      19
     ],
     [
       "Finance & Professional",
-      5
+      16
+    ],
+    [
+      "Construction & Engineering",
+      15
     ],
     [
       "Tech & Software",
-      4
+      7
     ]
   ],
   "top_towns": [
@@ -113,6 +113,7 @@
     "Oldham",
     "Oxford",
     "Peterborough",
+    "Plymouth",
     "Portsmouth",
     "Preston",
     "Reading",
@@ -134,7 +135,6 @@
     "Warrington",
     "Watford",
     "Wembley",
-    "Woking",
     "Wolverhampton",
     "York"
   ],
