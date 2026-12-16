@@ -1,15 +1,96 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16 02:08 UTC",
-  "sha256": "63f6694a56c4281b2d10e1dbba389e8a9690479213ee7f8bf9d645cb7002fa82",
-  "total": 127288,
+  "updated": "2026-12-16 16:57 UTC",
+  "sha256": "abd3bfbf74727275dd13d7de26449d9c77c73749658828c8e34437adb4aa422a",
+  "total": 127285,
   "net_drift": -3,
-  "added_count": 52,
-  "removed_count": 55,
-  "downgrades_count": 1,
+  "added_count": 70,
+  "removed_count": 73,
+  "downgrades_count": 2,
   "added": [
     [
-      "515 Capital Limited",
+      "3P Foods Ltd TA Heavenly Desserts",
+      "Birmingham",
+      "",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "A&S Fitters Ltd",
+      "Enfield",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "AEGEAN TRADING LIMITED",
+      "LONDON",
+      "",
+      "Retail & Commerce",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Alphabet Westbourne Ltd T/A Annabel's Nursery",
+      "Bournemouth",
+      "",
+      "Agriculture & Food Production",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "APOLLO INT UK LTD",
+      "Rainham",
+      "England",
+      "Other",
+      [
+        "Creative Worker",
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Axcel Hospitality (Exmouth) Limited",
+      "Exmouth",
+      "",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Balaena Birkenhead Limited",
+      "Birkenhead",
+      "Wirral",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Birchenoak Equestrian",
+      "Butterleigh",
+      "Devon",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Blanche Wealth Ltd",
       "London",
       "",
       "Finance & Professional",
@@ -19,9 +100,9 @@
       "A"
     ],
     [
-      "ACE FUELS LIMITED",
-      "Maidenhead",
-      "Berkshire",
+      "Bryn Helyg Limited",
+      "Gwynedd",
+      "Wales",
       "Other",
       [
         "Skilled Worker"
@@ -29,98 +110,7 @@
       "A"
     ],
     [
-      "ATC Initiative Ltd.",
-      "Croydon",
-      "London",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Atmosfuture Limited",
-      "London",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Bartletts",
-      "London",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "BASEMENT STRUCTURES LIMITED",
-      "Cleckheaton",
-      "West Yorkshire",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Belmont Orthodontic Centre",
-      "Shrewsbury",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Bollin Clinic Ltd",
-      "Altrincham",
-      "",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "C/O Rayner Essex LLP Liberty Industrial Ltd",
-      "London,",
-      "",
-      "Manufacturing & Industry",
-      [
-        "Global Business Mobility: Senior or Specialist Worker",
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Care Expertise Group Limited",
-      "Croydon",
-      "Surrey",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "B"
-    ],
-    [
-      "CHRIST COMPASSION MINISTRY INTERNATIONAL",
-      "SOUTH RUISLIP",
-      "MIDDLESEX",
-      "Other",
-      [
-        "Tier 2 Ministers of Religion"
-      ],
-      "A"
-    ],
-    [
-      "CHURCHHILL DENTAL PRACTICE",
+      "Camden Residential Care Home",
       "London",
       "",
       "Healthcare & Care",
@@ -130,38 +120,8 @@
       "A"
     ],
     [
-      "Daily Bake Manufacturing Ltd",
-      "ARMAGH",
-      "Co. Armagh",
-      "Manufacturing & Industry",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "DT Contracting (South West) Ltd",
-      "Cwmbran",
-      "Torfaen",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Eglinton (Timber Products) Ltd",
-      "Londonderry",
-      "N. Ireland",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "GlobalDots UK LTD",
-      "Manchester",
+      "CHINTA GROUP (KENT) LTD",
+      "Kent",
       "",
       "Other",
       [
@@ -170,28 +130,8 @@
       "A"
     ],
     [
-      "Holistic Head Health Ltd",
-      "Kington",
-      "",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Instructional Design and Training Limited",
-      "Bracknell",
-      "Berkshire",
-      "Education & Research",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Invasix UK Limited T/A InMode",
-      "London",
+      "Chokshi Limited",
+      "March",
       "",
       "Other",
       [
@@ -200,78 +140,8 @@
       "A"
     ],
     [
-      "LEMON CRISPY CHICKEN & PIZZA LTD",
-      "Luton",
-      "",
-      "Hospitality & Food",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "LOGAN PHARMACEUTICALS LIMITED",
-      "Glasgow",
-      "",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "M95 Lymington Ltd",
-      "LYMINGTON",
-      "Hampshire",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "MAGDALENE GROCER LIMITED",
-      "Kirkcaldy",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "MBA CAR SERVICES LTD",
-      "BRISTOL",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "MONTYSGB LTD",
-      "London",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "MOUNTFORD CHEMISTS LIMITED",
-      "NEW BARNET",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "MPD FM Limited",
-      "Dagenham",
+      "City Executive Consultants Limited",
+      "Woodford Green",
       "Essex",
       "Other",
       [
@@ -280,19 +150,50 @@
       "A"
     ],
     [
-      "Nichols Plc",
-      "Newton Le Willows",
-      "Merseyside",
+      "Clinuvel (UK) Ltd",
+      "Egham",
+      "Surrey",
       "Other",
       [
+        "Global Business Mobility: Senior or Specialist Worker",
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "NWG GROUP LTD",
-      "Worcester Park",
+      "CMM Constructions Ltd",
+      "Slough",
       "",
+      "Construction & Engineering",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Cumbernauld Retail Ltd",
+      "BROXBURN",
+      "",
+      "Retail & Commerce",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "DANIYAL HALAL MEATS & GROCERIES LTD",
+      "Ilford",
+      "Essex",
+      "Agriculture & Food Production",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "DINULA PVT LTD",
+      "Basildon",
+      "Essex",
       "Other",
       [
         "Skilled Worker"
@@ -300,18 +201,18 @@
       "A"
     ],
     [
-      "Oceva Risk Solutions Ltd",
+      "Edwardian Group Limited",
       "London",
       "",
-      "Tech & Software",
+      "Other",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "One Shop Global Limited",
-      "Bolton",
+      "EE STRUCTURES LTD",
+      "London",
       "",
       "Other",
       [
@@ -320,9 +221,19 @@
       "A"
     ],
     [
-      "Pesapeer Payment Limited",
-      "Milton",
-      "Cambridge",
+      "EP Medical Group Ltd",
+      "Birmingham",
+      "Greater London",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Finesse Chiropractic Limited",
+      "Birmingham",
+      "",
       "Other",
       [
         "Skilled Worker"
@@ -330,8 +241,48 @@
       "A"
     ],
     [
-      "PLUM TREE CARE LTD",
-      "Edinbrugh",
+      "First Step Foods Limited T/a Heavenly Desserts",
+      "Brighton",
+      "",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Fresh Wholesale Limited",
+      "Manchester",
+      "",
+      "Retail & Commerce",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "GANESHA CONVENIENCE LTD",
+      "WEST DRAYTON",
+      "",
+      "Retail & Commerce",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Green Dragon Inn Ltd",
+      "Hawes",
+      "North Yorkshire",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Headway Care Services Ltd",
+      "Birmingham",
       "",
       "Healthcare & Care",
       [
@@ -340,38 +291,8 @@
       "A"
     ],
     [
-      "POPADAMS LIMITED",
-      "Newcastle Upon Tyne",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Potters Forge Ltd",
-      "Maldon",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "QUALCODE LTD",
-      "London",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Quickfix Boiler Repair Services Ltd",
-      "Oldbury",
+      "HINGMED LTD",
+      "Birmingham",
       "West Midlands",
       "Other",
       [
@@ -380,7 +301,17 @@
       "A"
     ],
     [
-      "SABK LTD",
+      "IAM Technology Group Limited",
+      "Huddersfield",
+      "",
+      "Tech & Software",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "JJ SUPPLY UK LTD",
       "Ilford",
       "",
       "Other",
@@ -390,19 +321,40 @@
       "A"
     ],
     [
-      "SIMPLE CARE CONNECT LIMITED",
-      "CHATHAM",
+      "Kindlink Ltd",
+      "London",
       "",
-      "Healthcare & Care",
+      "Other",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "Smarter Planet Solutions Limited",
-      "Solihull",
-      "West Midlands",
+      "Kokoro EP Ltd",
+      "London",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Manychat UK Limited",
+      "London",
+      "",
+      "Other",
+      [
+        "Global Business Mobility: Senior or Specialist Worker",
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "MCMART GLOBAL LIMITED",
+      "London",
+      "",
       "Retail & Commerce",
       [
         "Skilled Worker"
@@ -410,9 +362,9 @@
       "A"
     ],
     [
-      "Songa Shipmanagement Ltd",
-      "Paisley",
-      "Renfrewshire",
+      "MGM UK ENTERPRISES LTD",
+      "Ilford",
+      "",
       "Other",
       [
         "Skilled Worker"
@@ -420,27 +372,17 @@
       "A"
     ],
     [
-      "Spacin Doors&Cabinets Ltd",
-      "Stansted",
+      "MicroFast Technologies Limited",
+      "ILFORD",
       "",
-      "Beauty & Wellbeing",
+      "Tech & Software",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "Spring Valley Childrens Care Home Ltd",
-      "Heywood",
-      "",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "STUDIO FRITH LIMITED",
+      "Mode Economics Limited",
       "London",
       "",
       "Other",
@@ -450,18 +392,38 @@
       "A"
     ],
     [
-      "Sunrise Mental Health Ltd",
-      "Woolwich",
-      "London",
-      "Healthcare & Care",
+      "Mount House School Ltd",
+      "Hadley Wood",
+      "Hertfordshire",
+      "Education & Research",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "T/A ASPECT EXHIBITIONS (Mayfield Brands Ltd)",
-      "NORTHAMPTON",
+      "Muller Property Services Limited",
+      "Alsager",
+      "Cheshire",
+      "Property & Real Estate",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Muzz Ltd",
+      "Woodford Green",
+      "Essex",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "N&S Consultants Limited",
+      "Birmingham",
       "",
       "Other",
       [
@@ -470,7 +432,332 @@
       "A"
     ],
     [
-      "Tamesis Dock Limited",
+      "N&V AUTOMOTIVE LTD LTD",
+      "TIPTON",
+      "",
+      "Motor & Automotive",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Nicolas James Building Limited",
+      "Bournemouth",
+      "",
+      "Construction & Engineering",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "OAKBERRY COVENT GARDEN LTD",
+      "London",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Opalene Consulting LLP",
+      "Sunningdale",
+      "",
+      "Finance & Professional",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Perth Islamic Society",
+      "Perth",
+      "",
+      "Charity & Faith",
+      [
+        "Tier 2 Ministers of Religion"
+      ],
+      "A"
+    ],
+    [
+      "PHYSIO HEALTH THERAPY LTD",
+      "Hounslow",
+      "",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Premier Assignments Ltd",
+      "Cumbria",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Raindrops Consulting Ltd",
+      "Milton Keynes",
+      "",
+      "Finance & Professional",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Red Technical Services Limited",
+      "Bristol",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Rise and Thrive Foundation",
+      "Birmingham",
+      "",
+      "Other",
+      [
+        "Charity Worker"
+      ],
+      "A"
+    ],
+    [
+      "Royal Grammar School",
+      "Newcastle upon Tyne",
+      "Tyne and Wear",
+      "Education & Research",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "SC Hospitality Limited T/A Slim Chickens",
+      "Tankersley",
+      "",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Shepherd Compello Limited",
+      "London",
+      "",
+      "Other",
+      [
+        "Global Business Mobility: Senior or Specialist Worker",
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "SHIFT S CONSULTING",
+      "London",
+      "",
+      "Finance & Professional",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "SILVER MARIS LOGISTICS LTD",
+      "OLDHAM",
+      "",
+      "Logistics & Transport",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "SPICA LOGISTICS LIMITED",
+      "London",
+      "",
+      "Logistics & Transport",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Sun Generation Limited",
+      "Bath",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "THE BAXTER HOUSE COUNSELLING LTD",
+      "Edinburgh",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "The Lamb Inn Crawley Limited",
+      "Witney",
+      "Oxfordshire",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "The Word Agency LTD",
+      "South Cave",
+      "East Yorkshire",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Thema Early Years Ltd",
+      "London",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "TOHO Europe Limited",
+      "London",
+      "",
+      "Other",
+      [
+        "Global Business Mobility: Senior or Specialist Worker",
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "TOLLCROSS GARAGE (1961) LIMITED",
+      "Glasgow",
+      "",
+      "Motor & Automotive",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Tollcross Medical Centre",
+      "Glasgow",
+      "",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "B"
+    ],
+    [
+      "Tungsten Automation Northern Ireland Ltd",
+      "Londonderry",
+      "",
+      "Property & Real Estate",
+      [
+        "Global Business Mobility: Senior or Specialist Worker",
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "UNITED REMIT LIMITED",
+      "Ilford",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "VERTEX INTERNATIONAL SOLUTIONS LTD",
+      "Stoke-On-Trent",
+      "",
+      "Tech & Software",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Wimbledon School of English",
+      "London",
+      "London",
+      "Education & Research",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ]
+  ],
+  "removed": [
+    [
+      "3ALFA GROUP LTD",
+      "Welwyn",
+      "UK",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "A Wong Limited",
+      "London",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "AAGOSH LTD",
+      "ilford",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "AbleCare (Menwinnion) Ltd T/A Menwinnion Country House Care Home",
+      "Penzance",
+      "Cornwall",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "APOLLO INT UK LTD",
       "London",
       "",
       "Other",
@@ -481,29 +768,19 @@
       "A"
     ],
     [
-      "The Health Suite Limited",
-      "Leicester",
-      "",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "UD (BRIXTON) LTD",
+      "Apples & Snakes Ltd",
       "London",
       "",
       "Other",
       [
-        "Skilled Worker"
+        "Creative Worker"
       ],
       "A"
     ],
     [
-      "WELLFIELD BUXTON LTD",
-      "Manchester",
-      "",
+      "Ardra and Athira Streets Limited",
+      "Bristol",
+      "Avon",
       "Other",
       [
         "Skilled Worker"
@@ -511,40 +788,38 @@
       "A"
     ],
     [
-      "WOMBWELL CONVENIENCE STORE LIMITED",
-      "Barnsley",
+      "Armada Engineering Ltd",
+      "Falmouth",
       "",
-      "Retail & Commerce",
+      "Construction & Engineering",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "WRAP LTD",
-      "Wallingford,",
+      "Awal Al Nahar Used Cars and Spare Part Tr UK Ltd",
       "England",
-      "Other",
+      "",
+      "Motor & Automotive",
       [
-        "Skilled Worker"
+        "Global Business Mobility: UK Expansion Worker"
       ],
       "A"
-    ]
-  ],
-  "removed": [
+    ],
     [
-      "515 Capital Limited",
-      "Radlett",
+      "Balmoral Comtec Limited",
+      "Aberdeen",
       "",
-      "Finance & Professional",
+      "Other",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "AAA HOSPITALITY LIMITED",
-      "CHERTSEY",
+      "BAY OF BENGAL (UK) LIMITED T/a Bay of Bengal Restaurant",
+      "Sheffield",
       "",
       "Hospitality & Food",
       [
@@ -553,9 +828,49 @@
       "A"
     ],
     [
-      "AAS Mid-Cap UK Branch",
-      "London",
+      "BENGAL SEA LTD T/A ELAICHI TANDOORI",
+      "GLASTONBURY",
       "",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Blue Building Services Ltd",
+      "Romford",
+      "",
+      "Construction & Engineering",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Byron & Byron Ltd,",
+      "enfield",
+      "london",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Cavu Caledonia Ltd",
+      "Glasgow",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Clinuvel (UK) Ltd",
+      "Leatherhead",
+      "Surrey",
       "Other",
       [
         "Global Business Mobility: Senior or Specialist Worker",
@@ -564,8 +879,8 @@
       "A"
     ],
     [
-      "Adder Technology Limited",
-      "Cambridge",
+      "Cloud Analytics Limited",
+      "Hertfordshire",
       "",
       "Tech & Software",
       [
@@ -574,39 +889,9 @@
       "A"
     ],
     [
-      "ASPECT EXHIBITIONS",
-      "NORTHAMPTON",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Astutis Ltd",
-      "CARDIFF",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "BLUE SKY SHOP FRONTS LTD",
-      "Bradford",
-      "",
-      "Retail & Commerce",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "BRIT ENGINEERING SERVICES LTD",
-      "Dunstable",
-      "England",
+      "CMM Constructions Ltd",
+      "Southall",
+      "Middlesex",
       "Construction & Engineering",
       [
         "Skilled Worker"
@@ -614,19 +899,19 @@
       "A"
     ],
     [
-      "CANAAN HEALTHCARE GROUP LIMITED",
-      "Fareham",
+      "CORENET TECH LTD",
+      "COVENTRY",
       "",
-      "Healthcare & Care",
+      "Tech & Software",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "CHAND OF SPICE LTD",
-      "MANSFIELD",
-      "ENGLAND",
+      "Craigmhor Lodge Hotel",
+      "Pitlochry",
+      "Perthshire",
       "Hospitality & Food",
       [
         "Skilled Worker"
@@ -634,68 +919,8 @@
       "A"
     ],
     [
-      "Cubix Contractors Limited",
-      "Hayes",
-      "",
-      "Construction & Engineering",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Deepdene Care Limited",
-      "West MIdalnds",
-      "",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "DNAe Group Holdings Limited",
-      "London",
-      "",
-      "Finance & Professional",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Energetika Industries LTD",
-      "London",
-      "Greater London",
-      "Manufacturing & Industry",
-      [
-        "Global Business Mobility: UK Expansion Worker"
-      ],
-      "A"
-    ],
-    [
-      "Evergreen House Care Home Limited",
-      "Tamworth",
-      "Staffordshire",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "GDK 2 Limited",
-      "West Bromwich",
-      "West Midlands",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "GlobalDots UK LTD",
-      "London",
+      "Culinary Arts Ltd",
+      "Eglington",
       "",
       "Other",
       [
@@ -704,38 +929,18 @@
       "A"
     ],
     [
-      "Golden Stool Services Ltd",
-      "Warrington",
-      "Cheshire",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Goshen Pharmacy Limited",
-      "Nottingham",
-      "Nottinghamshire",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "GPLANET CONSTRUCTION LTD",
-      "London",
+      "Cumbernauld Holdings Ltd T/A Dalshannon Farm Indian Restaurant",
+      "GLASGOW",
       "",
-      "Construction & Engineering",
+      "Hospitality & Food",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "Hill Group Services Ltd",
-      "Waltham Abbey",
+      "DINULA PVT LTD",
+      "Romford",
       "Essex",
       "Other",
       [
@@ -744,151 +949,98 @@
       "A"
     ],
     [
-      "Holistic Head Health Ltd",
-      "Gloucester",
-      "",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Hour of Grace Family Chapel International",
-      "Leeds",
+      "EASY SHOPPING 4 HOME LTD",
+      "OLDBURY",
       "",
       "Other",
       [
-        "Charity Worker",
-        "Religious Worker",
-        "Tier 2 Ministers of Religion"
+        "Skilled Worker"
       ],
       "A"
     ],
     [
-      "Instructional Design and Training Limited",
-      "Horsham",
-      "West Sussex",
-      "Education & Research",
+      "Elite Automotive Ltd",
+      "Milton Keynes",
+      "",
+      "Motor & Automotive",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "Kaya Advisory Ltd",
+      "Exchange House",
+      "Milton Keynes",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Fire Plus Security Ltd",
       "London",
       "",
-      "Finance & Professional",
+      "Security & Facilities",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "Konastone Healthcare Ltd",
-      "Tipton",
-      "West Midlands",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "KUKU PIRI PIRI LIMITED",
-      "GRAYS",
+      "FIRST CHOICE BUILDING SERVICES NOTTINGHAM LTD",
+      "Nottingham",
       "",
-      "Other",
+      "Construction & Engineering",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "Liberty Industrial Ltd",
-      "Northallerton",
-      "North Yorkshire",
-      "Manufacturing & Industry",
-      [
-        "Global Business Mobility: Senior or Specialist Worker",
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "M Z Media Production Ltd",
-      "Stockpory",
-      "",
-      "Media & Creative",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "MACH RESOURCES UK LTD",
-      "Warrington",
-      "",
-      "Other",
-      [
-        "Global Business Mobility: UK Expansion Worker"
-      ],
-      "A"
-    ],
-    [
-      "MAGDALENE GROCER LIMITED",
-      "EDINBURGH",
-      "",
-      "Retail & Commerce",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Manor Collection",
-      "Reigate, Surrey",
-      "SURREY",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Manorville Care Homes LTD",
-      "Sevenoaks",
-      "Kent",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Masq London Ltd",
-      "London",
-      "Southwalk",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "MCRA (U.K) Ltd.",
+      "Flori Construction Limited",
       "London",
       "",
-      "Other",
+      "Construction & Engineering",
       [
         "Skilled Worker"
       ],
       "A"
     ],
     [
-      "MLabs Ltd",
-      "Bedfordshire",
+      "help aid",
+      "Birmingham",
+      "",
+      "Other",
+      [
+        "Charity Worker"
+      ],
+      "A"
+    ],
+    [
+      "IAM Technology Group Limited",
+      "Sheffield",
+      "",
+      "Tech & Software",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "IN TOWN THAI CUISINE LTD",
+      "GLOUCESTER",
+      "GLOUCESTERSHIRE",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "INDIAN ARK KENILWORTH LTD TA Indian Ark",
+      "Kenilworth",
       "",
       "Other",
       [
@@ -897,8 +1049,8 @@
       "A"
     ],
     [
-      "NWG GROUP LTD",
-      "Croydon",
+      "J.W.SHOPFITTING LTD",
+      "Leicester",
       "",
       "Other",
       [
@@ -907,8 +1059,18 @@
       "A"
     ],
     [
-      "Ogbonna Properties",
-      "Cardiff",
+      "KASAN (UK) LIMITED",
+      "Oxford",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "KATHERINE ESTATES LIMITED",
+      "London",
       "",
       "Property & Real Estate",
       [
@@ -917,109 +1079,9 @@
       "A"
     ],
     [
-      "PLUM TREE CARE LTD",
-      "GLASGOW",
-      "",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Portal Studio Limited",
-      "London",
-      "",
-      "Media & Creative",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Potters Forge Ltd",
-      "Laindon",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Robin St. Pierre Ltd",
-      "London",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Rosling King LLP",
-      "London",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "ROVER BROTHERS IMPORT & EXPORT UK LIMITED (14895041)",
-      "Salford",
-      "ENGLAND",
-      "Other",
-      [
-        "Global Business Mobility: UK Expansion Worker"
-      ],
-      "A"
-    ],
-    [
-      "SABK LTD",
-      "Coventry",
-      "",
-      "Other",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "Smokemeats Ltd",
-      "London",
-      "",
-      "Agriculture & Food Production",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "STREET NI (TACKLING HOMELESSNESS) LTD  Street Soccer NI",
-      "belfast",
-      "NORTHERN IRELAND",
-      "Other",
-      [
-        "Charity Worker"
-      ],
-      "A"
-    ],
-    [
-      "Sunrise Mental Health Ltd",
-      "Orpington",
+      "Kindlink Ltd",
       "Kent",
-      "Healthcare & Care",
-      [
-        "Skilled Worker"
-      ],
-      "A"
-    ],
-    [
-      "SWANFIELD LIMITED",
-      "Loughton",
-      "Essex",
+      "Canterbury",
       "Other",
       [
         "Skilled Worker"
@@ -1027,8 +1089,99 @@
       "A"
     ],
     [
-      "Tax Shop Global Limited",
-      "Bolton",
+      "kitchen in a box limited",
+      "Leeds",
+      "",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Kofax Northern Ireland Ltd",
+      "Londonderry",
+      "",
+      "Property & Real Estate",
+      [
+        "Global Business Mobility: Senior or Specialist Worker",
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Krimas Ltd T/A In Parma",
+      "London",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "KSA GOLD LTD",
+      "CARMARTHENSHIRE",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Lenore Care Ltd",
+      "Whitley Bay",
+      "Tyne and Wear",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Mariso Holding Ltd",
+      "Birmingham",
+      "West Midlands",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Melburay Ltd",
+      "London",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "MGM UK ENTERPRISES LTD",
+      "Walsall",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "MicroFast Technologies Limited",
+      "Harrow",
+      "",
+      "Tech & Software",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "MILLENNIUM MINI MARKET LTD",
+      "Wallsend",
       "",
       "Retail & Commerce",
       [
@@ -1037,8 +1190,18 @@
       "A"
     ],
     [
-      "The Clerkenwell Brothers",
+      "MKA Advisory Ltd",
       "London",
+      "",
+      "Finance & Professional",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Muzz Ltd",
+      "Ilford",
       "",
       "Other",
       [
@@ -1047,9 +1210,49 @@
       "A"
     ],
     [
-      "The Spice Lover Ltd",
-      "Taunton",
-      "Somerset",
+      "N.K.F INDUSTRIES UK LTD",
+      "Southall",
+      "",
+      "Manufacturing & Industry",
+      [
+        "Global Business Mobility: UK Expansion Worker"
+      ],
+      "A"
+    ],
+    [
+      "Nicolas James Building Limited",
+      "Southampton",
+      "",
+      "Construction & Engineering",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Payroll Sorted Ltd",
+      "Rayleigh",
+      "Essex",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Premier Assignments Ltd",
+      "Ingleton",
+      "North Yorkshire",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Premkumar Thurairajah T/A Hello Chicken HAPPY COD",
+      "coventry",
+      "",
       "Hospitality & Food",
       [
         "Skilled Worker"
@@ -1057,8 +1260,8 @@
       "A"
     ],
     [
-      "THIS IS TOMMY LTD",
-      "LONDON",
+      "Resin Products Ltd",
+      "Lichfield",
       "",
       "Other",
       [
@@ -1067,20 +1270,180 @@
       "A"
     ],
     [
-      "Total Waste Management Alliance Limited",
-      "Aberdeen",
-      "",
-      "Other",
+      "SILVER MARIS LOGISTICS LTD",
+      "Manchester",
+      "Lancashire",
+      "Logistics & Transport",
       [
-        "Global Business Mobility: Senior or Specialist Worker"
+        "Skilled Worker"
       ],
       "A"
     ],
     [
-      "TR Wings Limited T/A Wingers",
-      "Cannock",
+      "SPICA LOGISTICS LIMITED",
+      "Maidenhead",
+      "",
+      "Logistics & Transport",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "SSRM TECHNOLOGIES LTD",
+      "Reading",
+      "",
+      "Tech & Software",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Stepping Stones Matthew and Michael Healthcare LTD",
+      "Plymouth",
+      "",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Streat 87 Ltd",
+      "Birmingham",
+      "West Midlands",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Sykes Capital Ltd",
+      "Reading",
+      "Berkshire",
+      "Finance & Professional",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Synchrosity Limited",
+      "London",
       "",
       "Other",
+      [
+        "Global Business Mobility: UK Expansion Worker"
+      ],
+      "A"
+    ],
+    [
+      "Taj Bar & Kitchen Ltd",
+      "Prestwick",
+      "",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "TECHNO GULF LIMITED (15269387)",
+      "London",
+      "",
+      "Tech & Software",
+      [
+        "Global Business Mobility: UK Expansion Worker"
+      ],
+      "A"
+    ],
+    [
+      "The Care Staff Consulting Limited",
+      "Cambridge",
+      "",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "THE CARING COMPANY RUTLAND LTD",
+      "Oakham",
+      "",
+      "Healthcare & Care",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "The Meeting Bar & Restaurant",
+      "London",
+      "",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "The Social Innovation Partnership",
+      "London",
+      "",
+      "Finance & Professional",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Thema Early Years Ltd",
+      "Weybridge",
+      "",
+      "Other",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "UNITED RESTAURANT SW19 LTD",
+      "LONDON",
+      "",
+      "Hospitality & Food",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "VERTEX INTERNATIONAL SOLUTIONS LTD",
+      "High Wycombe",
+      "",
+      "Tech & Software",
+      [
+        "Skilled Worker"
+      ],
+      "A"
+    ],
+    [
+      "Well Co Engineering Automation UK Ltd",
+      "Birmingham",
+      "",
+      "Construction & Engineering",
+      [
+        "Global Business Mobility: UK Expansion Worker"
+      ],
+      "A"
+    ],
+    [
+      "ZEESHAN SIDDIQUE PHOTOGRAPHY & FILMS LTD",
+      "Manchester",
+      "",
+      "Media & Creative",
       [
         "Skilled Worker"
       ],
@@ -1089,8 +1452,13 @@
   ],
   "downgrades": [
     [
-      "Temperance Care Limited",
-      "Cliftonville",
+      "W.H. Brakspear & Sons Ltd",
+      "Henley-on-Thames",
+      "A -> B"
+    ],
+    [
+      "Cord Technologies Limited",
+      "London",
       "A -> B"
     ]
   ]
