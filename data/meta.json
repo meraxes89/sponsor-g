@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-29 14:49 UTC",
-  "total": 127264,
-  "added_since_last_run": 119,
-  "removed_since_last_run": 142,
-  "added_recently": 119,
-  "removed_recently": 142,
-  "net_drift": -23,
+  "updated": "2026-12-30 13:57 UTC",
+  "total": 127107,
+  "added_since_last_run": 37,
+  "removed_since_last_run": 194,
+  "added_recently": 37,
+  "removed_recently": 194,
+  "net_drift": -157,
   "downgraded_recently": 0,
   "total_flagged": 9490,
-  "total_serious": 2234,
-  "total_notable": 1687,
+  "total_serious": 2230,
+  "total_notable": 1685,
   "total_nmw": 389,
-  "risk_pct": 7.46,
+  "risk_pct": 7.47,
   "top_flagged_locations": [
     [
       "London",
-      2694
+      2691
     ],
     [
       "Manchester",
@@ -37,23 +37,23 @@
   "top_revoked_sectors": [
     [
       "Healthcare & Care",
-      11
+      16
     ],
     [
       "Finance & Professional",
-      9
+      13
     ],
     [
-      "Tech & Software",
-      8
-    ],
-    [
-      "Construction & Engineering",
-      8
+      "Charity & Faith",
+      12
     ],
     [
       "Hospitality & Food",
-      8
+      11
+    ],
+    [
+      "Education & Research",
+      10
     ]
   ],
   "top_towns": [
